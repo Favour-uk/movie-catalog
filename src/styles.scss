@@ -1,1 +1,15 @@
-/* You can add global styles to this file, and also import other style files */
+/* Reset default browser spacing */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background-color: #121212; /* Set global background to match your app */
+}
+
+/* Ensure the root angular element also fills the space */
+app-root {
+  display: block;
+  min-height: 100vh;
+  background-color: #121212;
+}/* You can add global styles to this file, and also import other style files */

@@ -1,0 +1,136 @@
+/* 1. THE GRID - Strict 6x2 layout */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); 
+  row-gap: 30px; 
+  column-gap: 20px;
+  padding: 40px;
+  background-color: #121212;
+  min-height: 100vh;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* 2. ADAPTIVE BREAKPOINTS */
+@media (max-width: 1100px) {
+  .movie-grid { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 768px) {
+  .movie-grid { grid-template-columns: repeat(2, 1fr); padding: 20px; }
+}
+
+/* 3. THE MOVIE CARD */
+.movie-card {
+  color: white;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+
+  &:hover {
+    transform: translateY(-8px);
+  }
+
+  &__poster-container {
+    width: 100%;
+    aspect-ratio: 2 / 3; /* Standard Poster Ratio */
+    margin-bottom: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    background-color: #222;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  &__info {
+    padding: 0 2px;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  &__meta {
+    display: flex;
+    justify-content: space-between; /* Locks year to left and rating to right */
+    align-items: center;
+    margin-top: 5px;
+  }
+
+  &__year {
+    color: #888;
+    font-size: 0.85rem;
+  }
+
+  &__rating {
+    /* REMOVED POSITION ABSOLUTE: Now stays in its own card */
+    color: #ffc107;
+    font-size: 0.85rem;
+    font-weight: bold;
+  }
+}
+
+/* 4. MODAL & UTILS */
+.modal-backdrop {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex; justify-content: center; align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+
+.movie-modal {
+  background: white;
+  color: #111;
+  width: 90%; max-width: 650px;
+  border-radius: 16px;
+  padding: 30px;
+  position: relative;
+  animation: popIn 0.3s ease-out;
+}
+
+.modal-content {
+  display: flex; gap: 25px;
+  &__poster-wrapper {
+    flex-shrink: 0; width: 220px; aspect-ratio: 2/3;
+    border-radius: 8px; overflow: hidden;
+  }
+  &__img { width: 100%; height: 100%; object-fit: cover; }
+  &__text { flex: 1; text-align: left; }
+  &__title { margin: 0; font-size: 28px; font-weight: 800; }
+  &__year { display: block; color: #666; margin-bottom: 15px; }
+  &__genres { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px; }
+  &__genre-tag { background: #f0f2f5; padding: 5px 12px; border-radius: 6px; font-size: 12px; color: #444; }
+  &__description { line-height: 1.6; color: #333; font-size: 15px; }
+  &__rating-badge {
+    position: absolute; bottom: 30px; right: 30px;
+    background: #f0f2f5; padding: 10px 20px; border-radius: 10px; font-weight: 800; font-size: 20px;
+  }
+}
+
+.close-btn {
+  position: absolute; top: 15px; right: 15px;
+  border: none; background: none; font-size: 30px; color: #ccc; cursor: pointer;
+  &:hover { color: #000; }
+}
+
+@keyframes popIn { from { transform: scale(0.95); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+.error-msg {
+  background: rgba(255, 68, 68, 0.1); color: #ff4444;
+  padding: 12px; text-align: center; border-radius: 8px; margin: 20px;
+}

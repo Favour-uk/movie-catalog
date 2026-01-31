@@ -1,0 +1,112 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "year": 2010,
+      "genres": ["Action", "Sci-Fi"],
+      "rating": 8.8,
+      "description": "A thief who steals corporate secrets through dream-sharing technology.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Interstellar",
+      "year": 2014,
+      "genres": ["Drama", "Sci-Fi"],
+      "rating": 8.7,
+      "description": "Explorers travel through a wormhole in space to ensure humanity's survival.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg"
+    },
+    {
+      "id": "3",
+      "title": "The Dark Knight",
+      "year": 2008,
+      "genres": ["Action", "Crime"],
+      "rating": 9.0,
+      "description": "Batman faces the Joker in a battle for Gotham's soul.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg"
+    },
+    {
+      "id": "4",
+      "title": "The Prestige",
+      "year": 2006,
+      "genres": ["Drama", "Mystery"],
+      "rating": 8.5,
+      "description": "Two stage magicians engage in a battle to create the ultimate illusion.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/d/d2/Prestige_poster.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Memento",
+      "year": 2000,
+      "genres": ["Mystery", "Thriller"],
+      "rating": 8.4,
+      "description": "A man with short-term memory loss tracks his wife's murderer.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/c/c7/Memento_poster.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Gladiator",
+      "year": 2000,
+      "genres": ["Action", "Adventure"],
+      "rating": 8.5,
+      "description": "A former Roman General sets out to exact vengeance against a corrupt emperor.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/f/fb/Gladiator_%282000_film_poster%29.png"
+    },
+    {
+      "id": "7",
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "genres": ["Crime", "Drama"],
+      "rating": 8.9,
+      "description": "The lives of mob hitmen and a gangster's wife intertwine.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGNhMDIzZTUtNTBlZi00MTRlLWFjM2ItYzViMjE3YzI5MjljXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg"
+    },
+    {
+      "id": "8",
+      "title": "The Matrix",
+      "year": 1999,
+      "genres": ["Action", "Sci-Fi"],
+      "rating": 8.7,
+      "description": "A computer hacker learns about the true nature of his reality.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNzQzOTk3OTAtNDQ0Zi00ZTVkLWI0MTEtMDllZjNkYzNjNTc4L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg"
+    },
+    {
+      "id": "9",
+      "title": "Forrest Gump",
+      "year": 1994,
+      "genres": ["Drama", "Romance"],
+      "rating": 8.8,
+      "description": "Historical events unfold from the perspective of an Alabama man.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/6/67/Forrest_Gump_poster.jpg"
+    },
+    {
+      "id": "10",
+      "title": "The Lion King",
+      "year": 1994,
+      "genres": ["Animation", "Adventure"],
+      "rating": 8.5,
+      "description": "A lion prince is targeted by his treacherous uncle.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTYxNGMyZTYtMjE3MS00MzNjLWFjNmYtMDk3N2FmM2JiM2M1XkEyXkFqcGdeQXVyNjY5NDU4NzI@._V1_.jpg"
+    },
+    {
+      "id": "11",
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "genres": ["Drama"],
+      "rating": 9.3,
+      "description": "Two imprisoned men bond over a number of years.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDE3ODcxYzMtY2YzZC00NmNlLWJiNDMtZDViZWM2MzIxZDYwXkEyXkFqcGdeQXVyNjAwNDUxODI@._V1_.jpg"
+    },
+    {
+      "id": "12",
+      "title": "Spirited Away",
+      "year": 2001,
+      "genres": ["Animation", "Adventure"],
+      "rating": 8.6,
+      "description": "A girl wanders into a world ruled by gods and spirits.",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/Spirited_Away_Japanese_poster.png"
+    }
+  ]
+}
